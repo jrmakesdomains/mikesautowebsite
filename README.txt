@@ -1,4 +1,4 @@
-https://github.com/jrmakesdomains/mikesautowebsite/blob/main/Mikes%20Website.html
+file:///C:/Users/Shaun/Downloads/New%20folder%20(2)/Mikes%20Website.html
 hero.jpg            Homepage hero (wide, ~1920x1080)
 about.jpg           About section (landscape 4:3, ~1200x900)
 vehicle1-1.jpg      Vehicle 1 photos (add -2, -3, ... as many as you like)
